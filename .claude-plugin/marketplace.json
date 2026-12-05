@@ -4,7 +4,7 @@
     "name": "Wael Mansour"
   },
   "metadata": {
-    "description": "",
+    "description": "A curated marketplace of professional-grade Claude Code plugins for .NET Clean Architecture, Azure cloud solutions, and OWASP LLM security auditing.",
     "version": "1.0.0"
   },
   "plugins": [

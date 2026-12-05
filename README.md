@@ -35,31 +35,22 @@ Comprehensive security auditing agent that identifies and mitigates OWASP LLM To
 
 ### Install the Marketplace
 
-```bash
-claude-code plugin install waelouf/claude-code-powerups
+Inside Claude Code, run:
+
+```
+/plugin marketplace add waelouf/claude-code-powerups
 ```
 
 This will make all powerups in this marketplace available for installation.
 
 ### Install Individual Powerups
 
-After installing the marketplace, you can install specific powerups:
+After adding the marketplace, install the powerups you want:
 
-```bash
-# Install Clean Architecture Powerup
-claude-code plugin install waelouf/cc-powerup-clean-architecture
-
-# Install Azure Architect Powerup
-claude-code plugin install waelouf/cc-powerup-azure-architect
-
-# Install OWASP LLM Security Auditor
-claude-code plugin install waelouf/cc-powerup-owasp-llm
 ```
-
-Or install all powerups at once:
-
-```bash
-claude-code plugin install waelouf/cc-powerup-clean-architecture waelouf/cc-powerup-azure-architect waelouf/cc-powerup-owasp-llm
+/plugin install clean-architecture-powerup@claude-code-powerups
+/plugin install azure-architect-powerup@claude-code-powerups
+/plugin install owasp-llm-auditor-powerup@claude-code-powerups
 ```
 
 ---
